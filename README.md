@@ -158,5 +158,6 @@ Observe CPU spike in Grafana dashboards.
 ---
 
 ## ✅ Final Outcome
-Successfully implemented system monitoring and gained a strong understanding of **observability in production environments**.
+System monitoring and gained a strong understanding of **observability in production environments**.
+
 “I implemented monitoring using Prometheus and Grafana, scraped system metrics via Node Exporter, visualized CPU, memory, and disk usage, simulated load, and observed real-time metric changes to understand observability.”
